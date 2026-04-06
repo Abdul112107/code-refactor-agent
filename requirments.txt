@@ -1,0 +1,7 @@
+langchain==0.1.16
+langchain-core==0.1.52
+langchain-community==0.0.34
+pydantic==1.10.13
+ollama==0.1.9
+tiktoken==0.6.0
+python-dotenv==1.0.1
